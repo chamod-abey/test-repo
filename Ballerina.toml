@@ -1,0 +1,4 @@
+[package]
+org = "chamodorg"
+name = "test_repo"
+version = "1.0.0"
